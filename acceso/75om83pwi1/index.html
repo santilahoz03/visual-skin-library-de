@@ -4,28 +4,91 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Dein Zugang · Die Visuelle Hautbibliothek</title>
+<title>Die Visuelle Hautbibliothek · Dein Zugang</title>
 <style>
-  html, body { margin:0; background:#fbf9ff; color:#1c2340; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  .wrap { max-width:560px; margin:0 auto; padding:64px 20px; text-align:center; }
-  .badge { display:inline-block; font-size:12px; letter-spacing:.08em; text-transform:uppercase; background:#f3effd; color:#5133bf; padding:6px 12px; border-radius:99px; font-weight:700; }
-  h1 { font-size:28px; line-height:1.2; margin:18px 0 10px; color:#14215c; }
-  p { font-size:17px; line-height:1.55; color:#5b6280; }
-  .card { background:#fff; border:1px solid #e6defa; border-radius:16px; padding:24px 20px; margin-top:28px; }
-  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; background:#1f9d63; margin-right:8px; animation:p 1.6s infinite; }
-  @keyframes p { 50% { opacity:.3; } }
-  @media (prefers-reduced-motion: reduce) { .dot { animation:none; } }
+:root{--bg:#fbf9ff;--paper:#fff;--ink:#1c2340;--soft:#5b6280;--accent:#5133bf;--accent2:#6b46d6;--line:#e6defa;--navy:#14215c;--gold:#f2b53a}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:44px 18px 80px}
+.hero{text-align:center;margin-bottom:44px}
+.badge{display:inline-block;background:var(--navy);color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 14px;border-radius:99px;margin-bottom:16px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,5vw,36px);line-height:1.2;margin-bottom:12px;color:var(--navy)}
+.hero p{font-size:17px;color:var(--soft);max-width:640px;margin:0 auto}
+h2{font-size:20px;color:var(--navy);margin-bottom:8px;padding-bottom:10px;border-bottom:2px solid var(--gold)}
+.note{font-size:14px;color:var(--soft);margin:10px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-bottom:46px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 18px;display:flex;flex-direction:column}
+.card .ic{font-size:30px;margin-bottom:10px;line-height:1}
+.card h3{font-size:16px;margin-bottom:8px;line-height:1.3;color:var(--ink)}
+.card p{font-size:14px;color:var(--soft);flex:1;margin-bottom:16px;line-height:1.5}
+.btn{display:block;background:var(--accent);color:#fff;text-decoration:none;padding:11px 16px;border-radius:10px;font-weight:700;font-size:14px;text-align:center}
+.btn:hover{background:var(--accent2)}
+.soon{background:#f6f3fc}.soon h3,.soon .ic{opacity:.6}
+.btn.off{background:#e6defa;color:var(--soft);cursor:default}
+.steps{list-style:none;margin-bottom:46px}
+.steps li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
+.steps li:last-child{border-bottom:none}
+.num{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps b{display:block;margin-bottom:2px}.steps span{color:var(--soft);font-size:15px}
+.foot{text-align:center;font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding-top:22px}
+@media(max-width:520px){.wrap{padding:30px 14px 60px}.hero p{font-size:16px}}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <span class="badge">Kauf bestätigt</span>
-    <h1>Die Visuelle Hautbibliothek · 200 Illustrierte Guides für die Kabine + 7 Bonus-Guides</h1>
-    <p>Danke! Wir bereiten gerade dein Material vor. Diese Seite wird automatisch mit allen deinen Dateien aktualisiert.</p>
-    <div class="card">
-      <p><span class="dot"></span><strong>Speichere diesen Link</strong></p>
-      <p>Das ist dein lebenslanger Zugang. Schau in ein paar Stunden wieder vorbei, dann findest du das Hauptprodukt und alle Bonus-Guides.</p>
-    </div>
-  </div>
+<div class="wrap">
+<header class="hero">
+<span class="badge">Dein Zugang</span>
+<h1>Die Visuelle Hautbibliothek · 200 Illustrierte Guides für die Kabine + 7 Bonus-Guides</h1>
+<p>Alles als PDF im A4-Format: zum Ansehen am Handy, Tablet oder Computer oder zum Ausdrucken.</p>
+</header>
+
+<h2>Wo du anfangen kannst</h2>
+<ol class="steps">
+<li><div class="num">1</div><div><b>Öffne den Hautanalyse-Bogen (Bonus 1)</b><span>Er hilft dir, die Haut deiner Kundin vor jeder Behandlung strukturiert zu beurteilen.</span></div></li>
+<li><div class="num">2</div><div><b>Wähle eine Kollektion</b><span>Die Guides sind in 20 Kollektionen geordnet. Jeder Guide folgt demselben Aufbau, mit der Box „Tun · Vermeiden · Verweisen“.</span></div></li>
+<li><div class="num">3</div><div><b>Drucke die Wandcharts aus (Bonus 7)</b><span>Häng sie in der Kabine auf, damit du sie im Behandlungsalltag sofort zur Hand hast.</span></div></li>
+</ol>
+
+<h2>Die 7 Bonus-Guides</h2>
+<p class="note">Im Preis inbegriffen.</p>
+<div class="grid">
+<div class="card"><div class="ic">📋</div><h3>Bonus 1 · Professioneller Hautanalyse-Bogen</h3><p>9 Seiten · Bogen zur strukturierten Beurteilung der Haut vor der Behandlung.</p><a class="btn" href="bonos/bonus-1-professioneller-hautanalyse-bogen.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">🚦</div><h3>Bonus 2 · Wirkstoff-Ampel</h3><p>14 Seiten · Welche Wirkstoffe du kombinieren, trennen oder meiden solltest.</p><a class="btn" href="bonos/bonus-2-wirkstoff-ampel.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">📑</div><h3>Bonus 3 · 30 Behandlungsprotokolle Schritt für Schritt</h3><p>35 Seiten · 30 Protokolle für die Kabine mit Schritten, Vorsichtsmaßnahmen und wann du verweist.</p><a class="btn" href="bonos/bonus-3-30-behandlungsprotokolle.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">🧴</div><h3>Bonus 4 · Visueller Guide zu chemischen Peelings</h3><p>16 Seiten · Peeling-Arten, Tiefen, Vorbereitung, Nachsorge und Kontraindikationen.</p><a class="btn" href="bonos/bonus-4-visueller-guide-chemische-peelings.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">🔍</div><h3>Bonus 5 · Inhaltsstofflisten richtig lesen</h3><p>15 Seiten · INCI-Listen verstehen und Produkte sicher einordnen.</p><a class="btn" href="bonos/bonus-5-inhaltsstofflisten-richtig-lesen.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">🧩</div><h3>Bonus 6 · Die Verwechslungs-Charts</h3><p>21 Seiten · Ähnliche Hautbilder auf einen Blick unterscheiden.</p><a class="btn" href="bonos/bonus-6-die-verwechslungs-charts.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">📌</div><h3>Bonus 7 · Wandcharts für die Kabine</h3><p>12 Seiten · Zum Ausdrucken und Aufhängen in der Kabine.</p><a class="btn" href="bonos/bonus-7-wandcharts-fuer-die-kabine.pdf">Öffnen (PDF)</a></div>
+</div>
+
+<h2>Die 200 Guides in 20 Kollektionen</h2>
+<p class="note">Die Kollektionen 01 bis 05 sind jetzt verfügbar. Die übrigen kommen nach und nach dazu; du findest sie dann an dieser Stelle.</p>
+<div class="grid">
+<div class="card"><div class="ic">📚</div><h3>Kollektion 01 · Hautgrundlagen</h3><p>G001–G010 · 10 illustrierte Guides</p><a class="btn" href="guides/kollektion-01-hautgrundlagen.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">📚</div><h3>Kollektion 02 · Hautphysiologie</h3><p>G011–G020 · 10 illustrierte Guides</p><a class="btn" href="guides/kollektion-02-hautphysiologie.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">📚</div><h3>Kollektion 03 · Hauttypen &amp; Hautzustände</h3><p>G021–G030 · 10 illustrierte Guides</p><a class="btn" href="guides/kollektion-03-hauttypen-und-hautzustaende.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">📚</div><h3>Kollektion 04 · Hautanalyse</h3><p>G031–G040 · 10 illustrierte Guides</p><a class="btn" href="guides/kollektion-04-hautanalyse.pdf">Öffnen (PDF)</a></div>
+<div class="card"><div class="ic">📚</div><h3>Kollektion 05 · Phototypen &amp; Pigmentierung</h3><p>G041–G050 · 10 illustrierte Guides</p><a class="btn" href="guides/kollektion-05-phototypen-und-pigmentierung.pdf">Öffnen (PDF)</a></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 06 · Akne &amp; Ölige Haut</h3><p>G051–G060 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 07 · Hautalterung</h3><p>G061–G070 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 08 · Häufige Hautprobleme</h3><p>G071–G080 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 09 · Kosmetische Wirkstoffe</h3><p>G081–G090 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 10 · Peelings &amp; Kabine</h3><p>G091–G100 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 11 · Pflegeroutinen &amp; Home Care</h3><p>G101–G110 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 12 · Sicherheit &amp; Kontraindikationen</h3><p>G111–G120 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 13 · Weitere Hautprobleme</h3><p>G121–G130 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 14 · Behandlung dunklerer Hauttypen</h3><p>G131–G140 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 15 · Weitere kosmetische Wirkstoffe</h3><p>G141–G150 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 16 · Behandlungstechniken in der Kabine</h3><p>G151–G160 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 17 · Haut im Lebensverlauf</h3><p>G161–G170 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 18 · Körperhaut</h3><p>G171–G180 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 19 · Grundlagen der Produktkunde</h3><p>G181–G190 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+<div class="card soon"><div class="ic">⏳</div><h3>Kollektion 20 · Waxing, Brauen &amp; Wimpern</h3><p>G191–G200 · 10 illustrierte Guides</p><span class="btn off">In Vorbereitung</span></div>
+</div>
+
+<footer class="foot">Lehrmaterial. Ersetzt weder Ausbildung noch ärztliche Anweisung.</footer>
+</div>
 </body>
 </html>
